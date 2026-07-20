@@ -1,0 +1,39 @@
+{
+  "name": "stashbox",
+  "version": "0.1.0",
+  "description": "Local-first CLI to save, tag, and instantly retrieve shell commands, SQL queries, and code snippets",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node bin/run.js"
+  },
+  "keywords": [
+    "cli",
+    "snippets",
+    "shell",
+    "sqlite",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bin": {
+    "stash": "./bin/run.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@inquirer/prompts": "^8.5.2",
+    "better-sqlite3": "^12.11.1",
+    "chalk": "^4.1.2",
+    "clipboardy": "^2.3.0",
+    "commander": "^15.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}

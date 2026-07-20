@@ -1,0 +1,4 @@
+node_modules/
+*.log
+stashbox-export.json
+.DS_Store
